@@ -9,7 +9,7 @@ sudo docker-compose build
 sudo docker-compose up -d
 ```
 
-Create user
+Create user.
 
 ```bash
 sudo docker-compose exec web python create_user.py
